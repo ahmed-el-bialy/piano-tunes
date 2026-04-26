@@ -1,7 +1,7 @@
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
 
-import '../player.dart';
+import '../helper/player.dart';
 
 class KeyButton extends StatelessWidget {
   final MaterialColor kColor;
